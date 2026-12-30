@@ -8,6 +8,7 @@ use App\Models\User;
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
 use Illuminate\Support\Facades\Hash;
+use Illuminate\Support\Str;
 
 class PermissionSeeder extends Seeder
 {
@@ -16,6 +17,8 @@ class PermissionSeeder extends Seeder
      */
     public function run(): void
     {
+        $defaultPassword = config('app.seeder_default_password') ?: Str::random(40);
+
         // =============================================
         // 1. Granular Permissions (مفصلة لكل عملية)
         // =============================================
@@ -130,28 +133,28 @@ class PermissionSeeder extends Seeder
         // =============================================
 
         $superAdminUser = User::firstOrCreate([
-            'email' => 'admin@gmail.com',
+            'email' => 'admin@example.com',
         ], [
             'name' => 'Super Admin',
-            'password' => Hash::make('password'),
+            'password' => Hash::make($defaultPassword),
             'email_verified_at' => now(),
         ]);
         $superAdminUser->syncRoles('super-admin');
 
         $editorUser = User::firstOrCreate([
-            'email' => 'editor@gmail.com',
+            'email' => 'editor@example.com',
         ], [
             'name' => 'Content Editor',
-            'password' => Hash::make('password'),
+            'password' => Hash::make($defaultPassword),
             'email_verified_at' => now(),
         ]);
         $editorUser->syncRoles('editor');
 
         $moderatorUser = User::firstOrCreate([
-            'email' => 'moderator@gmail.com',
+            'email' => 'moderator@example.com',
         ], [
             'name' => 'Moderator',
-            'password' => Hash::make('password'),
+            'password' => Hash::make($defaultPassword),
             'email_verified_at' => now(),
         ]);
         $moderatorUser->syncRoles('moderator');

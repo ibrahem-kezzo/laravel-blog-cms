@@ -6,6 +6,12 @@
 *.md diff=markdown
 *.php diff=php
 
+public/** linguist-vendored
+*.min.js linguist-vendored
+*.min.css linguist-vendored
+*.map linguist-generated
+*.blade.php linguist-language=PHP
+
 /.github export-ignore
 CHANGELOG.md export-ignore
 .styleci.yml export-ignore

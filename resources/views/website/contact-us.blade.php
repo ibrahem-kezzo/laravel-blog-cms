@@ -38,7 +38,7 @@
                             <p class="text-slate-400 mt-3">The phrasal sequence of the is now so that many campaign and benefit</p>
 
                             <div class="mt-5">
-                                <a href="mailto:contact@example.com" class="relative inline-block font-semibold tracking-wide align-middle text-base text-center border-none after:content-[''] after:absolute after:h-px after:w-0 hover:after:w-full after:end-0 hover:after:end-auto after:bottom-0 after:start-0 after:duration-500 text-primary hover:text-primary after:bg-primary duration-500 ease-in-out">{{ setting_get('contact_email','info@gmail.com') }}</a>
+                                <a href="mailto:contact@example.com" class="relative inline-block font-semibold tracking-wide align-middle text-base text-center border-none after:content-[''] after:absolute after:h-px after:w-0 hover:after:w-full after:end-0 hover:after:end-auto after:bottom-0 after:start-0 after:duration-500 text-primary hover:text-primary after:bg-primary duration-500 ease-in-out">{{ setting_get('contact_email','info@example.com') }}</a>
                             </div>
                         </div>
                     </div>

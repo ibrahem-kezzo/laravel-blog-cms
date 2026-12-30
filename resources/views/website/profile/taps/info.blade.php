@@ -24,7 +24,7 @@
                     </svg>
                     <div class="flex-1">
                         <h6 class="text-primary dark:text-white font-medium mb-0">Email :</h6>
-                        <a href="" class="text-slate-400">jennyhot@hotmail.com</a>
+                        <a href="" class="text-slate-400">jenny@example.com</a>
                     </div>
                 </div>
                 </div>

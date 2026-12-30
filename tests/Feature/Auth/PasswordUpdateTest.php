@@ -13,13 +13,15 @@ class PasswordUpdateTest extends TestCase
 
     public function test_password_can_be_updated(): void
     {
-        $user = User::factory()->create();
+        $user = User::factory()->create([
+            'password' => Hash::make('test-password'),
+        ]);
 
         $response = $this
             ->actingAs($user)
             ->from('/profile')
             ->put('/password', [
-                'current_password' => 'password',
+                'current_password' => 'test-password',
                 'password' => 'new-password',
                 'password_confirmation' => 'new-password',
             ]);
